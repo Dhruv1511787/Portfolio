@@ -1,0 +1,9 @@
+.skill-card {
+  background: rgba(255,255,255,0.03);
+  border-radius: 12px;
+  padding: 22px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+}
+.skill-icon { font-size: 36px; color: #00c2ff; margin-bottom: 8px; }
+.skill-name { color: #ddd; font-weight: 600; }
